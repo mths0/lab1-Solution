@@ -96,19 +96,23 @@ public class Main {
 //        The average is: 5.2
 
         {
+            // ask user how many numbers he wants to input
+            // all numbers are accepted
             System.out.println("\n\nQuestion 4");
+
+            System.out.print("Enter the count of numbers: ");
+            int amountOfNumbers = scanner.nextInt();
 
             int counter = 0;
             double total = 0;
             double userInput = 0;
-            while (userInput != -1) {
-                System.out.print("Enter a number or -1 to exit: ");
+            for (int i = 0; i < amountOfNumbers; i++) {
+                System.out.print("Enter an integer: ");
                 userInput = scanner.nextInt();
-                if (userInput > 0) {
-                    total += userInput;
-                    counter++;
 
-                }
+                total += userInput;
+                counter++;
+
             }
             System.out.println("The average is: " + (total / counter));
         }
